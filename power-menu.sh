@@ -50,7 +50,6 @@ case "$choice" in
         fi
         ;;
     "Suspend")     systemctl suspend ;;
-    "Hibernate")   systemctl hibernate ;;
     "Restart")     systemctl reboot ;;
     "Shut Down")   systemctl poweroff ;;
     *) exit 1 ;;
