@@ -22,7 +22,6 @@ add() { labels+=("$1"); icons+=("$2"); }
 add "Lock Screen" "system-lock-screen-symbolic"
 add "Log Out"     "system-log-out-symbolic"
 add "Suspend"     "system-suspend-symbolic"
-grep -qw disk /sys/power/state 2>/dev/null && add "Hibernate" "system-hibernate-symbolic"
 add "Restart"     "system-reboot-symbolic"
 add "Shut Down"   "system-shutdown-symbolic"
 
